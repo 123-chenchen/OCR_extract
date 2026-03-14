@@ -10,8 +10,6 @@ __pycache__/
 # Virtual environment
 # ========================
 .venv/
-venv/
-env/
 
 # ========================
 # VSCode
@@ -34,8 +32,6 @@ step3_tensor_dataset/
 # Training outputs
 # ========================
 tmp_trainer/
-runs/
-logs/
 
 # ========================
 # Models
@@ -51,7 +47,7 @@ models/
 # ========================
 *.log
 *.tmp
-doc_tmp/
+_doc_tmp/
 
 
 
